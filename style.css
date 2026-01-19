@@ -1,0 +1,32 @@
+body {
+  font-family: system-ui, sans-serif;
+  background: #667eea;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  margin: 0;
+  text-align: center;
+}
+
+h1 { color: white; }
+
+#joke-box {
+  background: white;
+  border-radius: 12px;
+  padding: 40px;
+  margin: 20px;
+  min-height: 120px;
+  max-width: 500px;
+  display: grid;
+  place-items: center;
+}
+
+#joke-btn {
+  background: white;
+  color: #667eea;
+  border: none;
+  padding: 15px 30px;
+  font-size: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+}
