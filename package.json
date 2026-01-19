@@ -1,0 +1,12 @@
+{
+  "name": "dad-jokes",
+  "scripts": {
+    "prestart": "node generate-config.js",
+    "start": "npx serve",
+    "pretest": "node generate-config.js",
+    "test": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.40.0"
+  }
+}
