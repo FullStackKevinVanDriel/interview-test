@@ -1,7 +1,9 @@
 {
   "name": "dad-jokes",
   "scripts": {
-    "start": "vercel dev",
+    "prestart": "node generate-config.js",
+    "start": "npx serve",
+    "pretest": "node generate-config.js",
     "test": "playwright test"
   },
   "devDependencies": {
